@@ -1,6 +1,7 @@
+* [Home](Home)
 * Reports
    * [Report 0](report0.pdf "Report 0")
-   * [Report 1](Report-1.md)
+   * [Report 1](Report-1)
 * [Methods](pseudos.pdf)
    * [Solving Single-variable Equations]()
       * [Incremental Search]()
