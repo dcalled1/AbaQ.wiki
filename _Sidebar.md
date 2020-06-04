@@ -4,7 +4,7 @@
    * [Report 1](Report-1)
 * [User Manual]()
 * [Methods](pseudos.pdf)
-   * [Solving Single-variable Equations](methods/Root_Finding/RootFinding.md)
+   * [Solving Single-variable Equations](methods/Root_Finding/RootFinding)
       * [Incremental Search](methods/Root_Finding/IncrementalSearch.md)
       * [Bisection](methods/Root_Finding/Bisection.md)
       * [False Position](methods/Root_Finding/FalsePos.md)
