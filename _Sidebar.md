@@ -2,7 +2,7 @@
 * Reports
    * [Report 0](report0.pdf "Report 0")
    * [Report 1](Report-1)
-* [User Manual]()
+* [User Manual](UserManual)
 * [Methods](pseudos.pdf)
    * [Solving Single-variable Equations](methods/Root_Finding/RootFinding.md)
       * [Incremental Search](methods/Root_Finding/IncrementalSearch.md)
